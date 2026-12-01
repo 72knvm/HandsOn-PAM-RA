@@ -14,3 +14,6 @@ Repository ini berisi kumpulan pengerjaan Hands-On praktikum mata kuliah **Penge
 2. **P2 - Object-Oriented Programming - Hands-on**: Class & Inheritance, Interface, Data Class, Sealed Class.
 3. **P3 - Generics - Hands-on**: Generic Class (`Box<T>`), Bounded Type Parameter (`Comparable<T>`), Variance (`out T`).
 4. **P4 - Collections and co. - Hands-on**: Transformasi Collection, Grouping & Aggregation, Sequence vs List (Lazy Evaluation).
+
+## Modul Hands-On Pertemuan Utama PAM
+1. **P2 - Advanced Kotlin Coroutines Flow - Hands-on**: Coroutines (`async`/`await`), Flow Operators (`filter`, `map`, `collect`), dan `StateFlow` (`CounterManager`).
