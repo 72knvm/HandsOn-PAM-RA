@@ -16,6 +16,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.itera.pam.p5.laporkampus.LaporKampusNavApp
 import com.itera.pam.p5.latihan.Handson1Screen
 import com.itera.pam.p5.latihan.Handson2Screen
 import com.itera.pam.p5.latihan.Handson3Screen
@@ -25,6 +26,7 @@ private enum class Screen(val label: String) {
     Latihan1("Latihan 1 - NavHost Dasar"),
     Latihan2("Latihan 2 - Passing Data (toRoute)"),
     Latihan3("Latihan 3 - Bottom Navigation"),
+    LaporKampus("Demo LaporKampus - NavHost + DetailViewModel"),
 }
 
 @Composable
@@ -59,6 +61,7 @@ fun App() {
                         Screen.Latihan1 -> Handson1Screen()
                         Screen.Latihan2 -> Handson2Screen()
                         Screen.Latihan3 -> Handson3Screen()
+                        Screen.LaporKampus -> LaporKampusNavApp()
                     }
                 }
             }
