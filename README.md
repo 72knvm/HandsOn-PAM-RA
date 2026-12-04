@@ -17,3 +17,4 @@ Repository ini berisi kumpulan pengerjaan Hands-On praktikum mata kuliah **Penge
 
 ## Modul Hands-On Pertemuan Utama PAM
 1. **P2 - Advanced Kotlin Coroutines Flow - Hands-on**: Coroutines (`async`/`await`), Flow Operators (`filter`, `map`, `collect`), dan `StateFlow` (`CounterManager`).
+2. **P5 - Navigasi Antar Layar - Hands-on**: `NavHost` & `NavController`, Passing Data bertipe (`@Serializable` + `toRoute`), dan Bottom Navigation (`popUpTo`, `saveState`, `launchSingleTop`, `restoreState`).
