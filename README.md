@@ -21,3 +21,4 @@ Repository ini berisi kumpulan pengerjaan Hands-On praktikum mata kuliah **Penge
 3. **P6 - Networking REST API - Hands-on**: `HttpClient` (Ktor), JSON Serialization (`ignoreUnknownKeys`), `sealed interface UiState`, `pesanUntuk`, dan UI Loading/Success/Error.
 4. **P7 - Local Data Storage - Hands-on**: Preferensi key-value, SQLDelight (`Laporan.sq`, `Draf.sq`, `Catatan.sq`), persistent desktop driver (`JdbcSqliteDriver` berkas), dan pola offline-first.
 5. **P8 - Platform Specific Features - Hands-on**: `expect`/`actual` (`vibrate`, `hasCameraPermission`), Koin DI, interface + versi palsu (`PemberitahuPalsu`, `PenyediaLokasiPalsu`), `gedungTerdekat`, dan `TombolFoto` dengan izin kamera Android.
+6. **P9 - Integrasi AI API - Hands-on**: Gemini API (`RealAiRepository`), Prompt 4 Bagian (`susunPrompt`, `buildPrompt`), Structured Output (`Skema`, `SKEMA_SARAN`), `AsistenPalsu`, `AsistenGagal`, dan Chat UI.
